@@ -2,5 +2,5 @@ id=oneplus13_attestation_identity
 name=OnePlus 13 Factory Attestation Identity
 version=v1.0.0
 versionCode=100
-author=Codex
+author=lvdao222
 description=Restores the factory China attestation identity required by StrongBox and repaired TEE IDs
